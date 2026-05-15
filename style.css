@@ -1,0 +1,124 @@
+﻿/* Reset default browser styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Full-page background */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #74ebd5, #9face6);
+    padding: 20px;
+}
+
+/* Main white card */
+.container {
+    width: 100%;
+    max-width: 450px;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+/* Heading */
+h1 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+/* Subtitle */
+.container p {
+    color: #666;
+}
+
+/* Search area */
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+    /* City input */
+    .search-box input {
+        flex: 1;
+        padding: 12px;
+        border: 2px solid #ddd;
+        border-radius: 10px;
+        font-size: 16px;
+        outline: none;
+    }
+
+/* Buttons */
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 10px;
+    background: #007bff;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+    /* Button hover effect */
+    button:hover {
+        background: #0056b3;
+    }
+
+/* Location button */
+.location-btn {
+    width: 100%;
+    margin-bottom: 20px;
+    background: #28a745;
+}
+
+    /* Location button hover */
+    .location-btn:hover {
+        background: #1e7e34;
+    }
+
+/* Weather result card */
+.weather-card {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+    /* City name */
+    .weather-card h2 {
+        margin-bottom: 10px;
+        color: #333;
+    }
+
+    /* Weather icon */
+    .weather-card img {
+        width: 100px;
+        height: 100px;
+    }
+
+    /* Weather details */
+    .weather-card p {
+        margin: 8px 0;
+        font-size: 18px;
+        color: #444;
+    }
+
+/* Hidden section */
+.hidden {
+    display: none;
+}
+
+/* Error messages */
+.error {
+    color: red;
+    margin-top: 15px;
+    font-weight: bold;
+}
